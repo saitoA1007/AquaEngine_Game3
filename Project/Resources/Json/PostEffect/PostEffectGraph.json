@@ -1,0 +1,268 @@
+{
+    "links": [
+        {
+            "from": 1,
+            "slot": 0,
+            "to": 30
+        },
+        {
+            "from": 30,
+            "slot": 0,
+            "to": 7
+        },
+        {
+            "from": 7,
+            "slot": 0,
+            "to": 10
+        },
+        {
+            "from": 10,
+            "slot": 0,
+            "to": 13
+        },
+        {
+            "from": 13,
+            "slot": 0,
+            "to": 16
+        },
+        {
+            "from": 30,
+            "slot": 1,
+            "to": 16
+        },
+        {
+            "from": 16,
+            "slot": 0,
+            "to": 33
+        },
+        {
+            "from": 33,
+            "slot": 0,
+            "to": 20
+        },
+        {
+            "from": 20,
+            "slot": 0,
+            "to": 26
+        },
+        {
+            "from": 3,
+            "slot": 1,
+            "to": 26
+        },
+        {
+            "from": 26,
+            "slot": 0,
+            "to": 23
+        },
+        {
+            "from": 23,
+            "slot": 0,
+            "to": 5
+        }
+    ],
+    "nodes": [
+        {
+            "caustic": {
+                "debugView": false,
+                "dispersion": 1.0,
+                "emitRange": 32.0,
+                "enabled": true,
+                "gatherRadius": 4,
+                "iceShadowDensity": 0.800000011920929,
+                "intensity": 1.0,
+                "photonResolution": 1024,
+                "spectral": true
+            },
+            "iceAbsorption": {
+                "strength": 1.0
+            },
+            "id": 1,
+            "kind": "Scene",
+            "pos": [
+                -760.0,
+                284.0
+            ],
+            "rtao": {
+                "ambientIntensity": 0.30000001192092896,
+                "clampGamma": 1.0,
+                "debugView": false,
+                "enabled": true,
+                "historyClamp": true,
+                "radius": 1.5,
+                "sampleCount": 2,
+                "strength": 1.0
+            },
+            "textureLod": {
+                "bias": 0.0,
+                "enabled": true
+            }
+        },
+        {
+            "id": 3,
+            "kind": "UI",
+            "pos": [
+                1464.0,
+                620.0
+            ]
+        },
+        {
+            "id": 5,
+            "kind": "Output",
+            "pos": [
+                2440.0,
+                252.0
+            ]
+        },
+        {
+            "active": true,
+            "id": 7,
+            "kind": "Effect",
+            "name": "HighLumMask",
+            "params": {
+                "highLumMask": 0.800000011920929,
+                "softKnee": 0.5
+            },
+            "passName": "HighLumMaskPass",
+            "pos": [
+                -136.0,
+                -12.0
+            ],
+            "type": "HighLumMask"
+        },
+        {
+            "active": true,
+            "id": 10,
+            "kind": "Effect",
+            "name": "GaussVertical",
+            "params": {
+                "sd": 2.0
+            },
+            "passName": "",
+            "pos": [
+                168.0,
+                -12.0
+            ],
+            "type": "GaussVertical"
+        },
+        {
+            "active": true,
+            "id": 13,
+            "kind": "Effect",
+            "name": "GaussHorizontal",
+            "params": {
+                "sd": 2.0
+            },
+            "passName": "",
+            "pos": [
+                472.0,
+                -12.0
+            ],
+            "type": "GaussHorizontal"
+        },
+        {
+            "active": true,
+            "id": 16,
+            "kind": "Effect",
+            "name": "Bloom",
+            "params": {
+                "intensity": 1.0
+            },
+            "passName": "",
+            "pos": [
+                792.0,
+                244.0
+            ],
+            "type": "Bloom"
+        },
+        {
+            "active": true,
+            "id": 20,
+            "kind": "Effect",
+            "name": "ColorGrading",
+            "params": {
+                "grayscale": false,
+                "random": false,
+                "randomIntensity": 0.019999999552965164,
+                "randomTime": 1.0,
+                "sepia": false,
+                "vignetting": true,
+                "vignettingIntensity": 16.0,
+                "vignettingTime": 0.15000000596046448
+            },
+            "passName": "",
+            "pos": [
+                1448.0,
+                244.0
+            ],
+            "type": "ColorGrading"
+        },
+        {
+            "active": true,
+            "id": 23,
+            "kind": "Effect",
+            "name": "Dissolve",
+            "params": {
+                "threshold": 0.0
+            },
+            "passName": "",
+            "pos": [
+                2152.0,
+                244.0
+            ],
+            "type": "Dissolve"
+        },
+        {
+            "active": true,
+            "id": 26,
+            "kind": "Effect",
+            "name": "UIComposite",
+            "params": {},
+            "passName": "",
+            "pos": [
+                1864.0,
+                244.0
+            ],
+            "type": "UIComposite"
+        },
+        {
+            "active": false,
+            "id": 30,
+            "kind": "Effect",
+            "name": "Fog",
+            "params": {
+                "color": [
+                    0.40607619285583496,
+                    0.6151304841041565,
+                    0.876447856426239
+                ],
+                "density": 0.008999999612569809,
+                "maxOpacity": 0.6200000047683716,
+                "skyOpacity": 0.5910000205039978,
+                "startDistance": 54.5
+            },
+            "passName": "",
+            "pos": [
+                -472.0,
+                276.0
+            ],
+            "type": "Fog"
+        },
+        {
+            "active": true,
+            "id": 33,
+            "kind": "Effect",
+            "name": "ToneMapping",
+            "params": {
+                "exposure": 0.0
+            },
+            "passName": "",
+            "pos": [
+                1128.0,
+                244.0
+            ],
+            "type": "ToneMapping"
+        }
+    ],
+    "version": 1
+}
